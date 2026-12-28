@@ -106,7 +106,25 @@ The Tier-1 cities have high order volume with Delhi having the highest volume. W
 
 <img width="447" height="236" alt="image" src="https://github.com/user-attachments/assets/a92b3674-ea39-4e11-8ad5-951e36cdc6b2" />
 
-Pune leads all cities in late express orders . Most of the cities have moderate late orders **< 10%** while Pune tends to have around **25%** of it's express orders late meaning 1 in every 4 express order arrive late, needing an immediate action to find out the causes and minimize the SLA breach.
+Pune leads all cities in late express orders . Most of the cities have moderate late orders **< 10%** while Pune tends to have around **25%** of it's express orders late meaning 1 in every 4 express order arrive late, needing immediate action to find out the causes and minimize the SLA breach.
+
+
+### Order Distribution by Days in Week
+
+<img width="585" height="202" alt="image" src="https://github.com/user-attachments/assets/abb96271-d816-4ae7-8266-39506d9a8161" />
+
+Order volume and order-type mix are broadly flat across the week, with no clear day-of-week pattern to act on.
+
+
+### Top Product Across the Regions
+
+
+
+**In 2026**
+<img width="517" height="197" alt="image" src="https://github.com/user-attachments/assets/aebff07b-c746-4451-8391-f35a0aed8c78" /> <img width="521" height="201" alt="image" src="https://github.com/user-attachments/assets/4ebe7879-613e-44cb-8fa9-5a467235dde7" />
+
+
+Vitamins & Supplements is the top-selling category in most regions, except in the North, where Fever & Cold leads slightly. While sales are fairly balanced across categories in other regions, the North shows a much wider gap between its highest- and lowest-selling products.
 
 
 ## 🔑 Overall Key Takeaways
