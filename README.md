@@ -99,7 +99,7 @@ Live Dashboard Link : [https://app.powerbi.com/groups/me/reports/35a28946-8d6f-4
 
 <img width="592" height="240" alt="image" src="https://github.com/user-attachments/assets/8e70d9b0-fa75-41e7-8b46-cc45caed9d6b" />
 
-The Tier-1 cities has high order volume with Delhi having the highest volume. While express orders make up roughly one-third of the volume in most cities, Pune sits slightly higher around at 37%.
+The Tier-1 cities have high order volume with Delhi having the highest volume. While express orders make up roughly one-third of the volume in most cities, Pune sits slightly higher around at 37%.
 
 
 ### Delivery Status of Express Orders by City
