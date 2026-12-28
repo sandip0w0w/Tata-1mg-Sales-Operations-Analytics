@@ -13,6 +13,7 @@ Overall YoY performance shows modest growth—revenue up 4.7% (₹16.68M), order
 
 ## Ad-Hoc Analysis
 
+
 ---
 
 ### 1. For October 2026, find total orders, delivered orders, revenue and average order value (AOV)
