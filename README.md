@@ -7,11 +7,11 @@ This analysis is performed on an e-commerce dataset by Tata 1mg. An end-to-end S
 
 ---
 
-# Ad-Hoc Analysis
+## Ad-Hoc Analysis
 
 ---
 
-## 1. For October 2026, find total orders, delivered orders, revenue and average order value (AOV)
+### 1. For October 2026, find total orders, delivered orders, revenue and average order value (AOV)
 <img width="388" height="46" alt="image" src="https://github.com/user-attachments/assets/5a688095-fb36-4bff-86ae-035794eaaf6d" />
 
 ### Insights
@@ -19,74 +19,74 @@ October 2026 recorded a solid fulfillment rate of **92.1%** (1,658 delivered out
 
 ---
 
-## 2. List the top 10 cities by number of orders, with each city's % share of all orders
+### 2. List the top 10 cities by number of orders, with each city's % share of all orders
 
 <img width="232" height="235" alt="image" src="https://github.com/user-attachments/assets/85424c9d-4e8d-4639-b6ea-11bca7949ea3" />
 
-### Insights
+#### Insights
 The top three cities — Delhi, Bengaluru, and Mumbai. Together they account for nearly **45%** of all orders. This concentration highlights both strong market presence in metro cities and a potential risk if performance dips in any of these key markets. Tier-2 cities like Jaipur and Noida are also contributing meaningfully and may offer growth opportunities.
 
 ---
 
-## 3. For each express city, find the % of express orders delivered after 60 minutes
+### 3. For each express city, find the % of express orders delivered after 60 minutes
 <img width="445" height="237" alt="image" src="https://github.com/user-attachments/assets/d6cc8f53-6fdb-479a-92fb-670447313f83" />
 
-### Insights
+#### Insights
 Pune stands on top for express order breach with 28.22% breaches. The breach rate is nearly three time higher than most of the cities. Other metro cities like Mumbai, Delhi, Benguluru holds higher volume of 
 express orders with a controlled level of breaches standing below 10% each. Immediate attention is required in case of Pune for possible factors like delivery partner, traffic, and warehouse availability.
 
 ---
 
-## 4. Pune's express problem: which hour of the day has the highest average delivery time?
+### 4. Pune's express problem: which hour of the day has the highest average delivery time?
 
 <img width="346" height="520" alt="image" src="https://github.com/user-attachments/assets/8c0ac38f-3e12-4b2b-ad80-a6307f453de9" />
 
-### Insights
+#### Insights
 Late-night and early-morning hours (1 AM – 3 AM) show the highest average delivery times, though order volumes are very low. More concerning are the evening hours (8 PM – 9 PM), which combine relatively high volume with elevated delivery times of 58+ minutes. These peak evening slots appear to be the primary operational bottleneck in Pune and should be prioritised for capacity planning and partner allocation.
 
 ---
 
-## 5. Which acquisition channel brings customers with the highest average order value?
+### 5. Which acquisition channel brings customers with the highest average order value?
 
 <img width="395" height="57" alt="image" src="https://github.com/user-attachments/assets/3a107fa8-43b9-4194-bc4f-547688f9840e" />
 
-### Insights
+#### Insights
 The **Corporate** channel delivers the highest Average Order Value at ₹1,210 — approximately 6% above the overall October AOV. With nearly 3,000 orders, it also represents meaningful volume. This suggests that corporate partnerships and B2B-style acquisition routes are bringing in higher-value customers and deserve continued investment.
 
 ---
 
-## 6. Which lab tests have the highest share of Missed or Rescheduled collections?
+### 6. Which lab tests have the highest share of Missed or Rescheduled collections?
 <img width="525" height="451" alt="image" src="https://github.com/user-attachments/assets/6dec4b45-e020-4869-b023-0d1c8951e82f" />
 
-### Insights
+#### Insights
 Routine high-volume tests such as CBC, Thyroid Profile, and Vitamin D account for a disproportionate share of missed collections. CBC alone contributes over 12% of all missed samples. These tests are typically straightforward to collect, which points more towards operational or scheduling issues rather than clinical complexity. Focusing process improvements on the top 5–6 tests could meaningfully reduce overall missed collection rates.
 
 ---
 
-## 7.Which customers bought Diabetes medicines 3+ times but ordered nothing in October 2026?
+### 7.Which customers bought Diabetes medicines 3+ times but ordered nothing in October 2026?
 
 <img width="381" height="558" alt="image" src="https://github.com/user-attachments/assets/52cfba46-f0f3-43d1-bc26-6fa16346c759" />
 
 *(Additional customers with 10+ Diabetes orders also identified)*
 
-### Insights
+#### Insights
 A clear segment of high-engagement Diabetes customers (many with 10–16 historical orders) showed zero activity in October 2026. These users represent strong candidates for targeted retention outreach — personalised reminders, refill offers, or chronic care programme invitations. Given the recurring nature of Diabetes medication, even a modest recovery rate in this group could have a noticeable impact on monthly revenue and customer lifetime value.
 
 ---
 
-## 8. Are COD orders cancelled more often than UPI or card orders?
+### 8. Are COD orders cancelled more often than UPI or card orders?
 
 <img width="551" height="92" alt="image" src="https://github.com/user-attachments/assets/6a86868d-d90a-4c56-b2d5-96119e35f150" />
 
-### Insights
+#### Insights
 Cancellation rates across payment modes are relatively close, with COD only marginally higher than Card and UPI. While the absolute difference is small, COD still carries higher operational cost due to reverse logistics and inventory holding. UPI, which handles the largest volume, also shows the lowest cancellation rate, reinforcing the preference for digital payments from both a customer experience and operational efficiency standpoint.
 
 ---
-# Power BI Visualization
+## Power BI Visualization
 
 Live Dashboard Link : [https://app.powerbi.com/groups/me/reports/35a28946-8d6f-4cea-9c8e-f9ad3f43cd4a/50588f2729e8a8094027?experience=power-bi]
 
-## Key Performance Indicators
+### Key Performance Indicators
 
 <img width="1125" height="193" alt="image" src="https://github.com/user-attachments/assets/214d7e48-89d7-4d52-aeef-a745e0ca4d63" />
 
