@@ -86,13 +86,14 @@ Cancellation rates across payment modes are relatively close, with COD only marg
 
 Live Dashboard Link : [https://app.powerbi.com/groups/me/reports/35a28946-8d6f-4cea-9c8e-f9ad3f43cd4a/50588f2729e8a8094027?experience=power-bi]
 
-**Key Performance Indicators**
-<img width="1132" height="200" alt="image" src="https://github.com/user-attachments/assets/68c31c3b-49a9-4ef2-bc55-ab067d36743d" />
+## Key Performance Indicators
+
+<img width="1125" height="193" alt="image" src="https://github.com/user-attachments/assets/214d7e48-89d7-4d52-aeef-a745e0ca4d63" />
 
 1. Revenue : CY Revenue **₹16.68M** shows a YoY growth of **4.7%** vs PY Revenue **₹15.9M**, trailing the industry benchmark range of **7% - 8%**.
 2. Average Order Value: CY AOV **₹1,1746.49** shows a negligible YoY growth of **1.4%** vs PY AOV **₹1,160.7** indicating a mix of high-low value orders.
 3. Total Orders: CY Orders **15.24K** shows a moderate YoY growth of **3.3%** vs PY Orders **14.8K**
-4. Delivered Orders: CY Delivered Orders shows a moderate YoY growth of **3.2%** vs PY Delivered Orders
+4. Order Delivery Rate: CY Delivery Rate **93.01%** shows a negligible YoY decline of **0.03pp** vs PY Delivery Rate **93.03%**, effectively a noise though the team should target higher fulfillment.
 
 ## 🔑 Overall Key Takeaways
 
