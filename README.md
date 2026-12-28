@@ -5,6 +5,10 @@
 This analysis is performed on an e-commerce dataset by Tata 1mg. An end-to-end SQL based ad-hoc analysis is performed along with defined KPI and visualization performed using Power BI. The analysis focuses on the operational performance, customer behavior and delivery efficiencies for the year 2025 and 2026.
 
 
+## Executive Summary
+
+Overall YoY performance shows modest growth—revenue up 4.7% (₹16.68M), orders up 3.3% (15.24K), and delivery rate steady at 93.0%—with nearly 45% of orders concentrated in Delhi, Bengaluru, and Mumbai. The primary operational bottleneck is Pune express delivery (elevated SLA breaches peaking in evening slots). On the growth and efficiency side, the strongest levers are expanding the Corporate channel (₹1,210 AOV), re-engaging dormant Diabetes customers, and tightening scheduling for high-volume lab tests (CBC, Thyroid, Vitamin D).
+
 ---
 
 ## Ad-Hoc Analysis
@@ -118,23 +122,27 @@ Order volume and order-type mix are broadly flat across the week, with no clear 
 
 ### Top Product Across the Regions
 
-
+**In 2025**
+<img width="521" height="201" alt="image" src="https://github.com/user-attachments/assets/4ebe7879-613e-44cb-8fa9-5a467235dde7" />
 
 **In 2026**
-<img width="517" height="197" alt="image" src="https://github.com/user-attachments/assets/aebff07b-c746-4451-8391-f35a0aed8c78" /> <img width="521" height="201" alt="image" src="https://github.com/user-attachments/assets/4ebe7879-613e-44cb-8fa9-5a467235dde7" />
+<img width="517" height="197" alt="image" src="https://github.com/user-attachments/assets/aebff07b-c746-4451-8391-f35a0aed8c78" /> 
+
+In 2025, Vitamins & Supplements is the top-selling category in all the regions. While sales are fairly balanced across categories in other regions, the North shows a much wider gap between its highest- and lowest-selling products.
+In 2026, Vitamins & Supplements is the top-selling category in most regions, except in the North, where Fever & Cold leads slightly. While sales are fairly balanced across categories in other regions, the North shows a much wider gap between its highest- and lowest-selling products.
+Overall across both years, the sales are fairly balanced across categories in other region with having the similar sales trend. In the North we observe a difference in sales trend of Vitamins & Supplements and Fever & Cold category switching places.
 
 
-Vitamins & Supplements is the top-selling category in most regions, except in the North, where Fever & Cold leads slightly. While sales are fairly balanced across categories in other regions, the North shows a much wider gap between its highest- and lowest-selling products.
-
-
-## 🔑 Overall Key Takeaways
+### Overall Key Takeaways
 
 1. October 2026 showed healthy order fulfillment (92.1%) and a solid AOV of ₹1,144.
-2. Order volume is heavily concentrated in Delhi, Bengaluru, and Mumbai (≈45% combined).
-3. Pune’s Express delivery performance is a significant outlier (28% SLA breach) and requires urgent operational focus, especially during evening hours.
-4. Corporate acquisition channel delivers the highest-value customers.
-5. A defined set of high-frequency Diabetes customers went dormant in October and represent a clear retention opportunity.
-6. COD cancellations are only slightly higher than digital modes, but still warrant monitoring due to higher associated costs.
+2. 2026 had a moderate growth across Revenue, Average Order Value and Total Orders whereas, a negligible decrease in Order Delivery Rate.
+3. Order volume is heavily concentrated in Delhi, Bengaluru, and Mumbai (≈45% combined).
+4. Pune’s Express delivery performance is a significant outlier (28% SLA breach) and requires urgent operational focus, especially during evening hours.
+5. Corporate acquisition channel delivers the highest-value customers.
+6. A defined set of high-frequency Diabetes customers went dormant in October and represent a clear retention opportunity.
+7. COD cancellations are only slightly higher than digital modes, but still warrant monitoring due to higher associated costs.
+8. Most Regions have fair balance across categories except for North.
 
 ---
 
