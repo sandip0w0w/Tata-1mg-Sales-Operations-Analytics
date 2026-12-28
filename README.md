@@ -95,6 +95,20 @@ Live Dashboard Link : [https://app.powerbi.com/groups/me/reports/35a28946-8d6f-4
 3. Total Orders: CY Orders **15.24K** shows a moderate YoY growth of **3.3%** vs PY Orders **14.8K**
 4. Order Delivery Rate: CY Delivery Rate **93.01%** shows a negligible YoY decline of **0.03pp** vs PY Delivery Rate **93.03%**, effectively a noise though the team should target higher fulfillment.
 
+### Order Distribution of Top Cities by Volume
+
+<img width="592" height="240" alt="image" src="https://github.com/user-attachments/assets/8e70d9b0-fa75-41e7-8b46-cc45caed9d6b" />
+
+The Tier-1 cities has high order volume with Delhi having the highest volume. While express orders make up roughly one-third of the volume in most cities, Pune sits slightly higher around at 37%.
+
+
+### Delivery Status of Express Orders by City
+
+<img width="447" height="236" alt="image" src="https://github.com/user-attachments/assets/a92b3674-ea39-4e11-8ad5-951e36cdc6b2" />
+
+Pune leads all cities in late express orders . Most of the cities have moderate late orders **< 10%** while Pune tends to have around **25%** of it's express orders late meaning 1 in every 4 express order arrive late, needing an immediate action to find out the causes and minimize the SLA breach.
+
+
 ## 🔑 Overall Key Takeaways
 
 1. October 2026 showed healthy order fulfillment (92.1%) and a solid AOV of ₹1,144.
