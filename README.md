@@ -1,19 +1,17 @@
 # Tata 1mg Sales Operations Analytics
 
-## 📌 Project Overview
+## Introduction
 
-This project showcases end-to-end **SQL-based data analysis** on a simulated healthcare e-commerce dataset inspired by **Tata 1mg**. The analysis focuses on operational performance, customer behavior, delivery efficiency, and business health metrics for October 2026 and related periods.
+This analysis is performed on an e-commerce dataset by Tata 1mg. An end-to-end SQL based ad-hoc analysis is performed along with defined KPI and visualization performed using Power BI. The analysis focuses on the operational performance, customer behavior and delivery efficiencies for the year 2025 and 2026.
 
-The queries answer key business questions across **Orders**, **Delivery Performance**, **Customer Acquisition**, **Lab Services**, and **Retention**.
-
----
-
-# 📊 Results & Insights
 
 ---
 
-## 1. October 2026 Performance 
+# Ad-Hoc Analysis
 
+---
+
+## 1. For October 2026, find total orders, delivered orders, revenue and average order value (AOV)
 <img width="388" height="46" alt="image" src="https://github.com/user-attachments/assets/5a688095-fb36-4bff-86ae-035794eaaf6d" />
 
 ### Insights
@@ -21,24 +19,25 @@ October 2026 recorded a solid fulfillment rate of **92.1%** (1,658 delivered out
 
 ---
 
-## 2. Top 10 Cities by Order Volume
+## 2. List the top 10 cities by number of orders, with each city's % share of all orders
 
 <img width="232" height="235" alt="image" src="https://github.com/user-attachments/assets/85424c9d-4e8d-4639-b6ea-11bca7949ea3" />
 
 ### Insights
-The top three cities — Delhi, Bengaluru, and Mumbai — together account for nearly **45%** of all orders. This concentration highlights both strong market presence in metro cities and a potential risk if performance dips in any of these key markets. Tier-2 cities like Jaipur and Noida are also contributing meaningfully and may offer growth opportunities.
+The top three cities — Delhi, Bengaluru, and Mumbai. Together they account for nearly **45%** of all orders. This concentration highlights both strong market presence in metro cities and a potential risk if performance dips in any of these key markets. Tier-2 cities like Jaipur and Noida are also contributing meaningfully and may offer growth opportunities.
 
 ---
 
-## 3. Express Delivery SLA Breach by City
+## 3. For each express city, find the % of express orders delivered after 60 minutes
 <img width="445" height="237" alt="image" src="https://github.com/user-attachments/assets/d6cc8f53-6fdb-479a-92fb-670447313f83" />
 
 ### Insights
-Pune stands out as a clear outlier with a **28.22%** Express SLA breach rate — more than three times higher than most other cities. While Delhi handles the highest volume of Express orders, its breach rate remains comparatively controlled at 8.13%. Immediate attention is required in Pune to diagnose root causes such as delivery partner availability, traffic patterns, or warehouse readiness.
+Pune stands on top for express order breach with 28.22% breaches. The breach rate is nearly three time higher than most of the cities. Other metro cities like Mumbai, Delhi, Benguluru holds higher volume of 
+express orders with a controlled level of breaches standing below 10% each. Immediate attention is required in case of Pune for possible factors like delivery partner, traffic, and warehouse availability.
 
 ---
 
-## 4. Pune – Hourly Express Delivery Performance
+## 4. Pune's express problem: which hour of the day has the highest average delivery time?
 
 <img width="346" height="520" alt="image" src="https://github.com/user-attachments/assets/8c0ac38f-3e12-4b2b-ad80-a6307f453de9" />
 
@@ -47,7 +46,7 @@ Late-night and early-morning hours (1 AM – 3 AM) show the highest average deli
 
 ---
 
-## 5. Best Acquisition Channel by Average Order Value
+## 5. Which acquisition channel brings customers with the highest average order value?
 
 <img width="395" height="57" alt="image" src="https://github.com/user-attachments/assets/3a107fa8-43b9-4194-bc4f-547688f9840e" />
 
@@ -56,7 +55,7 @@ The **Corporate** channel delivers the highest Average Order Value at ₹1,210 �
 
 ---
 
-## 6. Lab Tests with Highest Missed Collections
+## 6. Which lab tests have the highest share of Missed or Rescheduled collections?
 <img width="525" height="451" alt="image" src="https://github.com/user-attachments/assets/6dec4b45-e020-4869-b023-0d1c8951e82f" />
 
 ### Insights
@@ -64,7 +63,7 @@ Routine high-volume tests such as CBC, Thyroid Profile, and Vitamin D account fo
 
 ---
 
-## 7. Diabetes Customers at Risk of Churn (October 2026)
+## 7.Which customers bought Diabetes medicines 3+ times but ordered nothing in October 2026?
 
 <img width="381" height="558" alt="image" src="https://github.com/user-attachments/assets/52cfba46-f0f3-43d1-bc26-6fa16346c759" />
 
@@ -75,7 +74,7 @@ A clear segment of high-engagement Diabetes customers (many with 10–16 histori
 
 ---
 
-## 8. Cancellation Rate by Payment Mode
+## 8. Are COD orders cancelled more often than UPI or card orders?
 
 <img width="551" height="92" alt="image" src="https://github.com/user-attachments/assets/6a86868d-d90a-4c56-b2d5-96119e35f150" />
 
@@ -83,6 +82,17 @@ A clear segment of high-engagement Diabetes customers (many with 10–16 histori
 Cancellation rates across payment modes are relatively close, with COD only marginally higher than Card and UPI. While the absolute difference is small, COD still carries higher operational cost due to reverse logistics and inventory holding. UPI, which handles the largest volume, also shows the lowest cancellation rate, reinforcing the preference for digital payments from both a customer experience and operational efficiency standpoint.
 
 ---
+# Power BI Visualization
+
+Live Dashboard Link : [https://app.powerbi.com/groups/me/reports/35a28946-8d6f-4cea-9c8e-f9ad3f43cd4a/50588f2729e8a8094027?experience=power-bi]
+
+**Key Performance Indicators**
+<img width="1132" height="200" alt="image" src="https://github.com/user-attachments/assets/68c31c3b-49a9-4ef2-bc55-ab067d36743d" />
+
+1. Revenue : CY Revenue **₹16.68M** shows a YoY growth of **4.7%** vs PY Revenue **₹15.9M**, trailing the industry benchmark range of **7% - 8%**.
+2. Average Order Value: CY AOV **₹1,1746.49** shows a negligible YoY growth of **1.4%** vs PY AOV **₹1,160.7** indicating a mix of high-low value orders.
+3. Total Orders: CY Orders **15.24K** shows a moderate YoY growth of **3.3%** vs PY Orders **14.8K**
+4. Delivered Orders: CY Delivered Orders shows a moderate YoY growth of **3.2%** vs PY Delivered Orders
 
 ## 🔑 Overall Key Takeaways
 
